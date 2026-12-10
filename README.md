@@ -7,6 +7,10 @@ Selected academic and guided projects demonstrating SQL, relational database des
 | [Animal Charity Database](animal-charity-database/) | MySQL, SQL | Individual university project: 13-table schema, relationships, sample records and reporting queries |
 | [Retail Sales Analysis](retail-sales-analysis/) | Excel | Guided project: weekly and product PivotTables, weekly PivotChart and written findings using 448 synthetic product-day records |
 
+## Software engineering project
+
+- [GrapheneTraceApp](graphenetrace-app/): React and ASP.NET Core source snapshot for pressure-data processing and visualisation. The upload excludes unverified measurement data and database exports. See its README for configuration changes and validation limits.
+
 ## Other projects
 
 - [DevChecks](https://github.com/Vanshita1600/DevChecks): Python/Flask assignment feedback application. This repository is currently private; access is required to view it.

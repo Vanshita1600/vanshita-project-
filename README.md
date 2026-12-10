@@ -11,6 +11,10 @@ Selected academic and guided projects demonstrating SQL, relational database des
 
 - [GrapheneTraceApp](graphenetrace-app/): React and ASP.NET Core source snapshot for pressure-data processing and visualisation. The upload excludes unverified measurement data and database exports. See its README for configuration changes and validation limits.
 
+## Java console project
+
+- [Test Data Management](test-data-management/): individual Software Principles implementation extracted from a submitted Word document. Supports sign-in and in-memory environment descriptions. Data masking is not implemented; compilation remains unverified.
+
 ## Other projects
 
 - [DevChecks](https://github.com/Vanshita1600/DevChecks): Python/Flask assignment feedback application. This repository is currently private; access is required to view it.

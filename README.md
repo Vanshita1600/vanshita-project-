@@ -1,0 +1,17 @@
+# Vanshita Talreja — Data Analysis Portfolio
+
+Selected academic and guided projects demonstrating SQL, relational database design and Excel reporting.
+
+| Project | Tools | Work demonstrated |
+|---|---|---|
+| [Animal Charity Database](animal-charity-database/) | MySQL, SQL | Individual university project: 13-table schema, relationships, sample records and reporting queries |
+| [Retail Sales Analysis](retail-sales-analysis/) | Excel | Guided project: weekly and product PivotTables, weekly PivotChart and written findings using 448 synthetic product-day records |
+
+## Other projects
+
+- [DevChecks](https://github.com/Vanshita1600/DevChecks): Python/Flask assignment feedback application. This repository is currently private; access is required to view it.
+- [Car Sales](https://github.com/Vanshita1600/Car-Sales): C inventory, purchasing and sales record application.
+
+The Excel dataset and starter workbook were generated with AI assistance. PivotTables, the weekly PivotChart, sorting and recorded findings were completed through a guided exercise. Portfolio descriptions distinguish these contributions from the university database project.
+
+These are educational examples, not deployed charity or retail systems. See each project README for setup and limitations.

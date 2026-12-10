@@ -1,0 +1,14 @@
+node_modules/
+bin/
+obj/
+.vs/
+.env
+.env.*
+!.env.example
+*.user
+*.db
+*.mdf
+*.ldf
+*.log
+GrapheneTraceApp.Api/appsettings.Local.json
+GrapheneTraceApp.Api/wwwroot/csvs/

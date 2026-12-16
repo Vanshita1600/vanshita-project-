@@ -27,6 +27,10 @@ Selected academic and guided projects demonstrating SQL, relational database des
 
 - [FinTec Four-Site Design](network-routing/): report-based OSPF, VLAN and DHCP design summary with addressing plan, review findings and verification limits.
 
+## Digital Security case study
+
+- [University Security Assessment](digital-security/): written risk assessment, cryptographic recommendations and hypothetical ransomware response planning, with evidence limits and review notes.
+
 ## Other projects
 
 - [DevChecks](https://github.com/Vanshita1600/DevChecks): Python/Flask assignment feedback application. This repository is currently private; access is required to view it.

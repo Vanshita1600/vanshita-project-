@@ -15,6 +15,10 @@ Selected academic and guided projects demonstrating SQL, relational database des
 
 - [Test Data Management](test-data-management/): individual Software Principles implementation extracted from a submitted Word document. Supports sign-in and in-memory environment descriptions. Data masking is not implemented; compilation remains unverified.
 
+## Operating Systems coursework
+
+- [DNS Lookup Scripts](operating-systems-dns/): original Bash and Windows batch coursework, with setup notes and documented defects. Bash syntax checked; Windows execution unverified.
+
 ## Other projects
 
 - [DevChecks](https://github.com/Vanshita1600/DevChecks): Python/Flask assignment feedback application. This repository is currently private; access is required to view it.

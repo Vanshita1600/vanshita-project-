@@ -35,6 +35,10 @@ Selected academic and guided projects demonstrating SQL, relational database des
 
 - [Windows Forensics Lab](digital-network-forensics/): report-based summary of memory acquisition, FAT32/NTFS examination, imaging and Windows network triage, with evidence and interpretation limits.
 
+## Computer Systems coursework
+
+- [Guided Networking Logbook](computer-systems/): number systems, IPv4 addressing, static routing and VLSM coursework summary with addressing review and validation limits.
+
 ## Other projects
 
 - [DevChecks](https://github.com/Vanshita1600/DevChecks): Python/Flask assignment feedback application. This repository is currently private; access is required to view it.

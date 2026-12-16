@@ -23,6 +23,10 @@ Selected academic and guided projects demonstrating SQL, relational database des
 
 - [Advanced Network Solutions](advanced-network-solutions/): report-based summary of a three-site Packet Tracer network design, with review findings. Configuration and simulation validation are pending.
 
+## Network Routing coursework
+
+- [FinTec Four-Site Design](network-routing/): report-based OSPF, VLAN and DHCP design summary with addressing plan, review findings and verification limits.
+
 ## Other projects
 
 - [DevChecks](https://github.com/Vanshita1600/DevChecks): Python/Flask assignment feedback application. This repository is currently private; access is required to view it.

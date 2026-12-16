@@ -19,6 +19,10 @@ Selected academic and guided projects demonstrating SQL, relational database des
 
 - [DNS Lookup Scripts](operating-systems-dns/): original Bash and Windows batch coursework, with setup notes and documented defects. Bash syntax checked; Windows execution unverified.
 
+## Network design coursework
+
+- [Advanced Network Solutions](advanced-network-solutions/): report-based summary of a three-site Packet Tracer network design, with review findings. Configuration and simulation validation are pending.
+
 ## Other projects
 
 - [DevChecks](https://github.com/Vanshita1600/DevChecks): Python/Flask assignment feedback application. This repository is currently private; access is required to view it.

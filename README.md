@@ -31,6 +31,10 @@ Selected academic and guided projects demonstrating SQL, relational database des
 
 - [University Security Assessment](digital-security/): written risk assessment, cryptographic recommendations and hypothetical ransomware response planning, with evidence limits and review notes.
 
+## Digital forensics coursework
+
+- [Windows Forensics Lab](digital-network-forensics/): report-based summary of memory acquisition, FAT32/NTFS examination, imaging and Windows network triage, with evidence and interpretation limits.
+
 ## Other projects
 
 - [DevChecks](https://github.com/Vanshita1600/DevChecks): Python/Flask assignment feedback application. This repository is currently private; access is required to view it.
